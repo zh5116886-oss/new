@@ -1,0 +1,6 @@
+{
+  "name": "Misbah-e-Shahzadi",
+  "description": "Your Daily Connection with the Holy Quran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
